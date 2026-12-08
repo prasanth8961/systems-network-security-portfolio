@@ -1,0 +1,26 @@
+# Brute-force SSH test from attacker-01 (192.168.100.20) to ops-01 (192.168.100.10)
+# Five consecutive failed SSH login attempts to trigger PAM faillock
+
+anonymous@attacker-01:~$ ssh newadmin@192.168.100.10
+newadmin@192.168.100.10's password: [wrong]
+Permission denied, please try again.
+newadmin@192.168.100.10's password: [wrong]
+Permission denied, please try again.
+newadmin@192.168.100.10's password: [wrong]
+Permission denied (publickey,password).
+
+anonymous@attacker-01:~$ ssh newadmin@192.168.100.10
+newadmin@192.168.100.10's password: [wrong]
+Permission denied, please try again.
+newadmin@192.168.100.10's password: [wrong]
+Permission denied (publickey,password).
+
+# Result on ops-01:
+newadmin@ops-01:~$ sudo faillock --user newadmin
+newadmin:
+When                Type  Source                                           Valid
+2026-12-08 20:15:32 RHOST 192.168.100.20                                      V
+2026-12-08 20:15:35 RHOST 192.168.100.20                                      V
+2026-12-08 20:15:38 RHOST 192.168.100.20                                      V
+2026-12-08 20:15:45 RHOST 192.168.100.20                                      V
+2026-12-08 20:15:48 RHOST 192.168.100.20                                      V

@@ -1,0 +1,20 @@
+# Lynis Audit Comparison — Before and After Week 6 Hardening
+
+BEFORE hardening:
+  Hardening index : [56] [###########         ]
+  Warnings        : 12
+  Suggestions     : 48
+
+AFTER hardening (Weeks 1-6 applied):
+  Hardening index : [72] [##############      ]
+  Warnings        : 4
+  Suggestions     : 29
+
+Improvements applied:
+  - SSH key-only authentication (Week 2)
+  - Password complexity and faillock (Week 3)
+  - Static ARP binding (Week 4)
+  - TLS on Nginx with security headers (Week 5)
+  - AppArmor profiles enforced (Week 6)
+  - File permission corrections
+  - Removed unused packages

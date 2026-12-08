@@ -1,0 +1,14 @@
+# Nmap scan from attacker-01 (192.168.100.20) targeting ops-01 (192.168.100.10)
+# Command: nmap -sV 192.168.100.10
+
+Starting Nmap 7.80
+Nmap scan report for 192.168.100.10
+Host is up (0.00045s latency).
+Not shown: 997 closed ports
+PORT    STATE SERVICE  VERSION
+22/tcp  open  ssh      OpenSSH 8.9p1 Ubuntu 3ubuntu0.10
+80/tcp  open  http     nginx 1.18.0 (Ubuntu)
+443/tcp open  ssl/http nginx 1.18.0 (Ubuntu)
+
+Service detection performed.
+Nmap done: 1 IP address (1 host up) scanned in 7.42 seconds

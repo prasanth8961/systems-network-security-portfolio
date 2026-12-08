@@ -1,0 +1,9 @@
+# /etc/pam.d/common-auth
+# PAM authentication with faillock brute-force protection
+
+auth    required                        pam_faillock.so preauth deny=5 unlock_time=900
+auth    [success=2 default=ignore]      pam_unix.so nullok
+auth    [default=die]                   pam_faillock.so authfail deny=5 unlock_time=900
+auth    requisite                       pam_deny.so
+auth    required                        pam_permit.so
+auth    optional                        pam_cap.so

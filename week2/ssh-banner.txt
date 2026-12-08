@@ -1,0 +1,6 @@
+*********************************************
+*  AUTHORISED ACCESS ONLY — ops-01          *
+*  All connections are logged and monitored. *
+*  Disconnect immediately if you are not an  *
+*  authorised user.                          *
+*********************************************

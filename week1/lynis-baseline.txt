@@ -1,0 +1,34 @@
+# Lynis Baseline Audit — ops-01
+# Date: Week 1 lab session
+# Command: sudo lynis audit system --quick
+
+Lynis 3.1.4
+
+[+] System tools
+  - Checking for basic system tools     [ FOUND ]
+  - Checking for available updates       [ OK ]
+
+[+] Boot and services
+  - Checking GRUB2 presence              [ FOUND ]
+  - Checking running services            [ DONE ]
+
+[+] Kernel
+  - Checking kernel version              [ DONE ]
+  - Checking loaded kernel modules       [ DONE ]
+
+[+] Users, Groups and Authentication
+  - Checking user accounts               [ DONE ]
+  - Checking shadow file                 [ OK ]
+
+[+] Networking
+  - Checking configured nameservers      [ DONE ]
+  - Checking firewall status             [ WEAK ]
+
+[+] SSH Support
+  - Checking SSH daemon                  [ FOUND ]
+  - Checking SSH configuration           [ WARNINGS ]
+
+Hardening index : [56] [###########         ]
+Tests performed : 272
+Warnings        : 12
+Suggestions     : 48
